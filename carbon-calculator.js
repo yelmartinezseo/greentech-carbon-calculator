@@ -1,3 +1,10 @@
+/*
+ * Carbon Calculator (Sustainable Web Design v3)
+ * © 2026 Yel Martínez — https://yel-martinez-portfolio.com
+ * SPDX-License-Identifier: GPL-2.0-or-later
+ * Software libre, sin garantía de ningún tipo. Licencia: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
+ * Herramienta independiente y orientativa; no es oficial ni sustituye asesoramiento profesional.
+ */
 (function(){
 'use strict';
 
@@ -203,7 +210,9 @@ document.getElementById('cc-dl-btn').addEventListener('click', function(){
         '  Media web (p50):      0.50 g CO₂eq/visita',
         '  Top 10% más limpio:   0.09 g CO₂eq/visita',
         '',
-        'NO INCLUYE: fabricación de hardware, Scope 1, emisiones de dispositivos.',
+        'NO INCLUYE: Scope 1 ni inventario propio de fabricación de hardware',
+        '(el modelo aplica un 19% genérico de producción). El consumo de los',
+        'dispositivos del usuario SÍ está incluido (52%).',
         'Cálculo 100% local en el navegador -- ninguna llamada a servicios externos.',
         '',
         'AVISO: Estimación no certificada. No reemplaza auditoría ISO 14064',

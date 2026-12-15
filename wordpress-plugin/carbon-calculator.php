@@ -3,7 +3,7 @@
  * Plugin Name: Calculadora de Huella Digital
  * Plugin URI:  https://yel-martinez-portfolio.com
  * Description: Estima la huella de carbono digital de cualquier sitio web. Modelo: Sustainable Web Design v3 (metodologia publica de Green Web Foundation, implementacion propia). Alcance: Scope 2 + Scope 3 cat.11 (GHG Protocol).
- * Version:     3.2.0
+ * Version:     3.2.1
  * Author:      Yel Martínez | Greentech
  * Author URI:  https://yel-martinez-portfolio.com
  * License:     GPL-2.0+
@@ -228,7 +228,7 @@ function cc_shortcode() {
         Intensidad de red eléctrica: <strong>European Environment Agency</strong> (España, Alemania, Francia, Países Bajos, Irlanda — 2024), <strong>U.S. Energy Information Administration</strong> (EE. UU. — 2023), <strong>International Energy Agency</strong> (media mundial, informe Electricity 2025 — 2024).<br>
         100% cliente: ningún dato sale de tu navegador, no se hace ninguna llamada a servicios externos, nada se guarda en ningún sitio.<br>
         <strong>Alcance:</strong> Scope 2 indirecto + Scope 3 cat. 11 (GHG Protocol Corporate Standard).<br>
-        <strong>No incluye:</strong> fabricación de hardware, Scope 1, emisiones de dispositivos del usuario final.<br>
+        <strong>No incluye:</strong> Scope 1 ni un inventario propio de fabricación de hardware (el modelo aplica un 19 % genérico de producción). <strong>Sí incluye</strong> el consumo energético de los dispositivos del usuario (52 %).<br>
         Esta estimación <strong>no constituye verificación certificada</strong> ni reemplaza auditoría conforme a ISO 14064.
     </div>
 
@@ -443,7 +443,9 @@ document.getElementById('cc-dl-btn').addEventListener('click', function(){
         '  Media web (p50):      0.50 g CO₂eq/visita',
         '  Top 10% más limpio:   0.09 g CO₂eq/visita',
         '',
-        'NO INCLUYE: fabricación de hardware, Scope 1, emisiones de dispositivos.',
+        'NO INCLUYE: Scope 1 ni inventario propio de fabricación de hardware',
+        '(el modelo aplica un 19% genérico de producción). El consumo de los',
+        'dispositivos del usuario SÍ está incluido (52%).',
         'Cálculo 100% local en el navegador -- ninguna llamada a servicios externos.',
         '',
         'AVISO: Estimación no certificada. No reemplaza auditoría ISO 14064',

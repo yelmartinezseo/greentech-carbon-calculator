@@ -35,10 +35,11 @@ Constantes del modelo SWD v3: `KWH_PER_GB=0.81` · datacenter 15% · red 14% · 
 | Estados Unidos | 367.4 gCO₂/kWh | 2023 | [U.S. Energy Information Administration (EIA)](https://www.eia.gov/tools/faqs/faq.php?id=74&t=11) — 0.81 lb CO₂/kWh convertido a gramos |
 | Media mundial | 445 gCO₂/kWh | 2024 | [International Energy Agency (IEA), informe "Electricity 2025"](https://www.iea.org/reports/electricity-2025/emissions) |
 
-No cubre: fabricación de hardware, Scope 1, ni emisiones de los dispositivos del usuario final más allá del consumo eléctrico durante la visita. Es una estimación con metodología declarada, no un certificado ni una auditoría ISO 14064.
+No cubre: Scope 1 ni un inventario propio de fabricación de hardware (el modelo aplica un 19 % genérico de producción). Sí cubre el consumo energético de los dispositivos del usuario durante la visita (52 % del modelo). Es una estimación con metodología declarada, no un certificado ni una auditoría ISO 14064.
 
 ## Changelog
 
+- **3.2.1** — corrige el texto de límites, que decía que no incluía las emisiones de los dispositivos cuando el modelo SWD v3 sí incluye su consumo (52 %); el cálculo no cambia. Añade la cabecera de licencia (SPDX GPL-2.0-or-later) y autoría al JS. Repo y copia del portfolio quedan idénticos.
 - **3.2.0** — elimina toda dependencia de terceros: quita las llamadas a la API de Green Web Foundation (Greencheck v3 e IP-to-CO2-intensity) y sustituye el dataset de intensidad de red (antes de Ember/GWF) por valores citados individualmente de EEA, EIA e IEA. Corrige la atribución de licencia: ya no se menciona "Apache 2.0" (no aplica a esta implementación). El plugin de WordPress pasa de 3 modos (URL/manual/mixto) a un único modo manual, sin AJAX, para tener el mismo comportamiento 100% cliente que la versión estática.
 - **3.1.1** — corrige un bug del modelo: el país del servidor no llegaba a afectar al resultado calculado, que siempre usaba la media mundial para el segmento datacenter. Ahora si el hosting no es verde, ese segmento usa la intensidad real del país elegido.
 - **3.1.0** — versión base, modelo Sustainable Web Design v3.
